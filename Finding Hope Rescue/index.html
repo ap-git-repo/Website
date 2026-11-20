@@ -34,7 +34,7 @@
            
     #hero  {--hero-back: #6EA9FA;
             --text-colour: #fff;
-            --pad-space:clamp(4.75rem, 15vh, 5rem) 2rem;}
+            --pad-space:clamp(4.75rem, 15vw, 10rem) 2rem;}
             
     .button{--butt-back: #FAB108;
             --link-colour: #fff;
@@ -43,11 +43,11 @@
             --link-deco: none;
             --link-active: #000}
             
-    #backUp{--link-colour: #fff;
-            --link-visit: #fff;
-            --link-hover: #fff;
+    #backUp{--link-colour: #000;
+            --link-visit: #000;
+            --link-hover: #000;
             --link-deco: none;
-            --link-active: #000}
+            --link-active: #fff}
     
     *{margin:0px;
       padding:0px;}
@@ -117,13 +117,35 @@
     .button a:active {text-decoration:var(--link-deco);
                       color:var(--link-active);}
             
-    h2 {font-family:Arial;
-        margin: 20px 5px 10px 5px}
+    .heading {font-family:Georgia;
+             color:#090054;
+             margin: 25px 5px 10px 5px}
         
     .animals{float:left;
-            width:clamp(19rem, 15vw + 1rem, 19em);
-            height:clamp(19rem, 15vw + 1rem, 19em);
-            margin:5px 1px 6px 5px;}
+            border:solid 1px #000;
+            margin:5px 1px 6px 5px;
+            text-align:center;}
+            
+    .animals figcaption {font-family:var(--font-prim);
+                        font-size:2rem;
+                        margin:0.1rem;}
+                        
+    .animals a:link  {text-decoration:var(--link-deco);
+                    color:#090054;}
+    
+    .animals a:hover {text-decoration:var(--link-deco);
+                     color:#000;}
+                     
+    
+    
+    .animals a:visited {text-decoration:var(--link-deco);
+                       color:#090054;}
+                    
+    .animals a:active {text-decoration:var(--link-deco);
+                      color:#444;}
+            
+    .animalsImage{width:clamp(19rem, 15vw + 1rem, 19em);
+                 height:clamp(19rem, 15vw + 1rem, 19em);}
             
     #backUp {background-color:var(--top-colour);
             border:var(--top-bord);
@@ -182,82 +204,152 @@
       </div>
       </div>
    </section>
+  
    <section>
-      <h2>Our Animals Available for Adopting</h2>
+      <h2 class="heading">Available for Adoption</h2>
+  <figure class="animals">
       <picture>
         <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animalsImage">
       </picture>
-
+      <figcaption>Whispy</figcaption></a>
+  </figure>
+  
+  <figure class="animals">
       <picture>
         <a href=""><source srcset="Images/Animals/Rosie.webp" type="image/webp">
-        <img src="Images/Animals/Rosie.jpg" alt="Picture of Rosie, a yorkshire terrier who loves nature" class="animals"></a>
+        <img src="Images/Animals/Rosie.jpg" alt="Picture of Rosie, a yorkshire terrier who loves nature" class="animalsImage">
       </picture>
-
+      <figcaption>Rosie</figcaption></a>
+  </figure>
+  
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Chip-&-Dale.webp" type="image/webp">
+        <img src="Images/Animals/Chip-&-Dale.jpg" alt="Picture of two italian greyhounds named Chip and Dale" class="animalsImage">
       </picture>
-
+      <figcaption>Chip & Dale</figcaption></a>
+  </figure>
+  
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Moris.webp" type="image/webp">
+        <img src="Images/Animals/Moris.jpg" alt="Picture of Moris, a shy black and white cat" class="animalsImage">
       </picture>
+      <figcaption>Moris</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Stella.webp" type="image/webp">
+        <img src="Images/Animals/Stella.jpg" alt="Picture of an australian shepherd named Stella" class="animalsImage">
       </picture>
+      <figcaption>Stella</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Cream.webp" type="image/webp">
+        <img src="Images/Animals/Cream.jpg" alt="Picture of Cream the curious white cat" class="animalsImage">
       </picture>
+      <figcaption>Cream</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Oreo.webp" type="image/webp">
+        <img src="Images/Animals/Oreo.jpg" alt="Picture of Oreo the happy border collie" class="animalsImage">
       </picture>
+      <figcaption>Oreo</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Winston.webp" type="image/webp">
+        <img src="Images/Animals/Winston.jpg" alt="Picture of Winston, the hard to impress grey tabby" class="animalsImage">
       </picture>
+      <figcaption>Winston</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Monty.webp" type="image/webp">
+        <img src="Images/Animals/Monty.jpg" alt="Picture of Monty the calm white-bellied tabby" class="animalsImage">
       </picture>
+      <figcaption>Monty</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Rajah.webp" type="image/webp">
+        <img src="Images/Animals/Rajah.jpg" alt="Picture of Rajah, a grey lynx-like tabby cat who loves to climb up trees" class="animalsImage">
       </picture>
+      <figcaption>Rajah</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Luna.webp" type="image/webp">
+        <img src="Images/Animals/Luna.jpg" alt="Picture of Luna, a black cat with heterochromia" class="animalsImage">
       </picture>
+      <figcaption>Luna</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Orion.webp" type="image/webp">
+        <img src="Images/Animals/Orion.jpg" alt="Picture of Orion, a mainecoon with a tabby pattern" class="animalsImage">
       </picture>
+      <figcaption>Orion</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Princess.webp" type="image/webp">
+        <img src="Images/Animals/Princess.jpg" alt="Picture of Princess, a ginger cat with a pink bow who loves to dress-up" class="animalsImage">
       </picture>
+      <figcaption>Princess</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Cheddar-Cheese.webp" type="image/webp">
+        <img src="Images/Animals/Cheddar-Cheese.jpg" alt="Picture of Cheddar Cheese the pampered corgi" class="animalsImage">
       </picture>
+      <figcaption>Cheddar Cheese</figcaption></a>
+  </figure>
 
+  <figure class="animals">
       <picture>
-        <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
-        <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
+        <a href=""><source srcset="Images/Animals/Cookie.webp" type="image/webp">
+        <img src="Images/Animals/Cookie.jpg" alt="Picture of Cookie, an appenzeller who loves long walks on the beach" class="animalsImage">
       </picture>
+      <figcaption>Cookie</figcaption></a>
+  </figure>
+
+  <figure class="animals">
+      <picture>
+        <a href=""><source srcset="Images/Animals/Jasmine.webp" type="image/webp">
+        <img src="Images/Animals/Jasmine.jpg" alt="Picture of Jasmine, a calm and elegant ragdoll" class="animalsImage">
+      </picture>
+      <figcaption>Jasmine</figcaption></a>
+  </figure>
+
+  <figure class="animals">
+      <picture>
+        <a href=""><source srcset="Images/Animals/Prince.webp" type="image/webp">
+        <img src="Images/Animals/Prince.jpg" alt="Picture of Prince, a beautiful russian blue with a tidy red bowtie" class="animalsImage">
+      </picture>
+      <figcaption>Prince</figcaption></a>
+  </figure>
+
+  <figure class="animals">
+      <picture>
+        <a href=""><source srcset="Images/Animals/Jasper.webp" type="image/webp">
+        <img src="Images/Animals/Jasper.jpg" alt="Picture of Jasper, a pomeranian with a pink flower collar" class="animalsImage">
+      </picture>
+      <figcaption>Jasper</figcaption></a>
+  </figure>
     <br class="clear">
    </section>
    <section id="backUp">
