@@ -12,14 +12,14 @@
 <style>
     :root {--head-back: #D2E8FC;
            --head-bord:solid #000 2px;
-           --head-pad:10px;
+           --head-pad:clamp(5px, vw+0.16rem, 10px);
            --font-prim: Arial, Helvetica;
            --font-sec: ;
-           --logo-w:clamp(4.9rem, 8vh + 1rem, 6em);
+           --logo-w:clamp(4.9rem, 8vh + 1rem, 5.5rem);
            --logo-h:auto;
            --logo-f:left;
            --logo-p:0px 20px;
-           --menu-w:clamp(4rem, 6vh + 1rem, 4.7rem);
+           --menu-w:clamp(4rem, 6vh + 1rem, 4.4rem);
            --menu-h:auto;
            --menu-f:right;
            --top-colour:#FAB108;
@@ -34,9 +34,20 @@
            
     #hero  {--hero-back: #6EA9FA;
             --text-colour: #fff;
-            --pad-space:clamp(4.75rem, 15vh, 5rem) 1rem;}
+            --pad-space:clamp(4.75rem, 15vh, 5rem) 2rem;}
             
-    .button{--butt-back: #FAB108;}
+    .button{--butt-back: #FAB108;
+            --link-colour: #fff;
+            --link-visit: #fff;
+            --link-hover: #fff;
+            --link-deco: none;
+            --link-active: #000}
+            
+    #backUp{--link-colour: #fff;
+            --link-visit: #fff;
+            --link-hover: #fff;
+            --link-deco: none;
+            --link-active: #000}
     
     *{margin:0px;
       padding:0px;}
@@ -55,8 +66,12 @@
           float:var(--menu-f);
           padding:var(--menu-p);}
     
-    #search {margin:10px;
-            float:left;}
+    #search {float:right;
+            padding:clamp(1rem, 1vh + 1rem, 1.5rem);}
+    
+    #inSearch{padding:clamp(0.5rem, 0.6vh + 0.16rem, 1.3rem);
+             width:30vw;
+             font-size:1.2rem;}
     
     .clear {clear:both;}
     
@@ -84,11 +99,27 @@
             margin-bottom:1rem;}
      
     .button{background-color:var(--butt-back);
-            width:10em;
+            width:13rem;
             border-radius:1rem;
             text-align:center;
-            font-variant:small-caps;}
+            font-variant:small-caps;
+            padding:0.6rem 0.1rem}
+    
+    .button a:link  {text-decoration:var(--link-deco);
+                    color:var(--link-colour);}
+    
+    .button a:hover {text-decoration:var(--link-deco);
+                    color:var(--link-hover);}
+    
+    .button a:visited {text-decoration:var(--link-deco);
+                       color:var(--link-visit);}
+                    
+    .button a:active {text-decoration:var(--link-deco);
+                      color:var(--link-active);}
             
+    h2 {font-family:Arial;
+        margin: 20px 5px 10px 5px}
+        
     .animals{float:left;
             width:clamp(19rem, 15vw + 1rem, 19em);
             height:clamp(19rem, 15vw + 1rem, 19em);
@@ -97,6 +128,18 @@
     #backUp {background-color:var(--top-colour);
             border:var(--top-bord);
             float:var(--top-align);}
+            
+    #backUp a:link  {text-decoration:var(--link-deco);
+                    color:var(--link-colour);}
+    
+    #backUp a:hover {text-decoration:var(--link-deco);
+                    color:var(--link-hover);}
+    
+    #backUp a:visited {text-decoration:var(--link-deco);
+                       color:var(--link-visit);}
+                    
+    #backUp a:active {text-decoration:var(--link-deco);
+                      color:var(--link-active);}
             
     #setFooter {background-color:var(--foot-back);
                 color:var(--foot-text);
@@ -116,13 +159,13 @@
       <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" id="logo">
    </picture>
    <nav>
-   <form id="search">
-      <input type="text" name="query" placeholder="Search" size="40">
-   </form>
    <picture>
       <source srcset="Images/Burger_Menu.png" type="image/png">
       <img src="Images/Burger_Menu.jpg" alt="More navigation options" id="menu">
    </picture>
+   <form id="search">
+      <input id="inSearch" type="search" name="query" placeholder="Search" size="40" maxlength="40">
+   </form>
    </nav>
    <br class="clear">
 </header>
@@ -140,6 +183,7 @@
       </div>
    </section>
    <section>
+      <h2>Our Animals Available for Adopting</h2>
       <picture>
         <a href=""><source srcset="Images/Animals/Whispy.webp" type="image/webp">
         <img src="Images/Animals/Whispy.jpg" alt="Picture of Whispy the energetic maltese dog" class="animals"></a>
@@ -223,6 +267,7 @@
 </main>
 
 <footer id="setFooter">
+  <nav>
       <section>
         <h3>Contact Details</h3>
         <p>Placeholder<br>
@@ -233,7 +278,7 @@
 
       <section>
         <h3>Navigation Links</h3>
-        <p>Placeholder<br>
+        <p><a href="sitemap.html">Sitemap</a><br>
         Placeholder<br>
         Placeholder<br>
         Placeholder</p>
@@ -254,6 +299,7 @@
         Placeholder<br>
         Placeholder</p>
       </section>
+  </nav>
      <br class="clear">
 </footer>
   </body>
