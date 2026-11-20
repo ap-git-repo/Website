@@ -15,8 +15,20 @@
     #setHeader{background-color: var(--head-back);
               border-bottom: solid #000 2px;}
       
-    .logo {width:100px;
-          height:auto;} 
+    #logo {width:100px;
+          height:auto;
+          float:left;
+          margin:0px 20px;} 
+    
+    #menu {width:70px;
+          height:60px;
+          float:right;
+          margin:20px;}
+    
+    #search {float:left;
+            margin:0px 20px}
+    
+    .clear {clear:both;}
      
 </style>
   <body>
@@ -24,16 +36,16 @@
  <picture>
     <source srcset="Logo/Pet_Logo_Text.webp" type="image/webp">
     <source srcset="Logo/Pet_Logo_Text.png" type="image/png">
-    <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" class="logo">
+    <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" id="logo">
  </picture>
- <form>
+ <form id="search">
     <input type="text" name="query" placeholder="Search" size="30">
  </form>
  <picture>
-    <source srcset="Burger_Menu.webp" type="image/webp">
-    <source srcset="Burger_Menu.png" type="image/png">
-    <img src="Burger_Menu.jpg" alt="More navigation options" class="logo">
+    <source srcset="Images/Burger_Menu.png" type="image/png">
+    <img src="Images/Burger_Menu.jpg" alt="More navigation options" id="menu">
  </picture>
+ <div class="clear"></div>
 </header>
 
 <main>
