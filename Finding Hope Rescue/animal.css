@@ -135,6 +135,16 @@
             
     .animalsImage{width:clamp(19rem, 15vw + 1rem, 19em);
                  height:clamp(19rem, 15vw + 1rem, 19em);}
+                 
+    .form-row {margin-bottom: 10px}
+    
+    .right-label {display: inline-block;
+                  width: 150px;
+                  text-align: right;
+                  margin-right: 10px}
+        
+    input[type="text"] {padding: 5px;
+                        border: 1px solid #ccc}
             
     #backUp {background-color:var(--top-colour);
             border:var(--top-bord);
