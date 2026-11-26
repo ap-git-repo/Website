@@ -1,4 +1,6 @@
-
+    *{margin:0px;
+      padding:0px;}
+    
     :root {--head-back: #D2E8FC;
            --head-bord:solid #000 2px;
            --head-pad:clamp(5px, vw+0.16rem, 10px);
@@ -37,9 +39,6 @@
             --link-hover: #000;
             --link-deco: none;
             --link-active: #fff}
-    
-    *{margin:0px;
-      padding:0px;}
     
     #setHeader{background-color: var(--head-back);
               border-bottom:var(--head-bord);

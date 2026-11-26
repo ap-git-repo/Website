@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
   <head>
-    <title>Title</title>
-    <meta charset='utf-8'>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finding Hope Rescue Form</title>
+    <meta name="keywords" content="adopt, rescue, adoption, rescues, finding hope rescue, dogs, cats, dog, cat, animal, animals, pet, pets">
+    <meta name="description" content="Adopt and browse rescues from the Finding Hope Rescue web site">
+    <meta name="author" content="Finding Hope Rescue">
+    <meta name="copyright" content="&copy;November 2026">
     <link rel="stylesheet" href="animal.css">
   </head>
   <body>
@@ -30,31 +32,71 @@
    <div class="form-row">
    <label class="right-label">Name: </label>  
     <input  autofocus="true" type="text" name=“username" 
-    placeholder="Enter your name" size="30" maxlength="20">
+    placeholder="Enter your name" size="30" maxlength="20" required>
    </div>
   <div class="form-row">
   <label class="right-label">Address 1: </label>
     <input type="text" name="useradd1" placeholder="Enter your address 1" 
-    size="30" maxlength="20" >
+    size="30" maxlength="20" required>
   </div>
   <div class="form-row">
   <label class="right-label">Address 2: </label>
     <input type="text" name="useradd2" placeholder="Enter your address 2" 
-     size="30" maxlength="20" >
-  </div>
+     size="30" maxlength="20">
   <div class="form-row">
-  <label class="right-label">Address 3: </label>
-    <input type="text" name="useradd3" value = Cork size="30" maxlength="20" >
+  <label class="right-label" for=“area”>County:</label>
+    <select name="area" id="area">
+      <optgroup label="Munster">
+        <option value="cork" selected="selected">Cork</option>
+        <option value="kerr">Kerry</option>
+        <option value="clar">Clare</option>
+        <option value="lime">Limerick</option>
+        <option value="tipp">Tipperary</option>
+        <option value="wate">Waterford</option>
+      </optgroup>
+      <optgroup label="Ulster">
+        <option value="antr">Antrim</option>
+        <option value="arma">Armagh</option>
+        <option value="cava">Cavan</option>
+        <option value="derr">Derry/Londonderry</option>
+        <option value="done">Donegal</option>
+        <option value="down">Down</option>
+        <option value="ferm">Fermanagh</option>
+        <option value="mona">Monaghan</option>
+        <option value="tyro">Tyrone</option>
+      </optgroup>
+      <optgroup label="Leinster">
+        <option value="carl">Carlow</option>
+        <option value="dubl">Dublin</option>
+        <option value="kild">Kildare</option>
+        <option value="kilk">Kilkenny</option>
+        <option value="loai">Laois</option>
+        <option value="long">Longford</option>
+        <option value="lout">Louth</option>
+        <option value="meat">Meath</option>
+        <option value="offa">Offaly</option>
+        <option value="west">Westmeath</option>
+        <option value="wexf">Wexford</option>
+        <option value="wick">Wicklow</option>
+      </optgroup>
+      <optgroup label="Connacht">
+        <option value="galw">Galway</option>
+        <option value="leit">Leitrim</option>
+        <option value="mayo">Mayo</option>
+        <option value="rosc">Roscommon</option>
+        <option value="slig">Sligo</option>
+      </optgroup>
+    </select>
+  </div> 
+  <div class="form-row">
+  <label class="right-label">Eircode: </label>
+    <input type="text" name="eircode" placeholder="Enter your eircode" 
+     size="30" maxlength="8" required>
   </div>
   <div class="form-row">
   <label class="right-label">Age: </label>
     <input type="text" name="age" placeholder="Enter your age" 
-     size=“30” maxlength=“20” >
-  </div>
-  <div class="form-row">
-   <label class="right-label">Comments: </label>
-   <textarea name=“comments“ rows=“5” cols=“60”>
-   </textarea>
+     size="30" maxlength="20">
   </div>
   
 <br>
@@ -91,10 +133,9 @@
     <input type="radio" name="grant" id=“grantno” value="no" >
     <label for=“grantno”>No </label>
     </form>
-  <div class="form-row">
-  
-<br>
 
+  <div class="form-row">
+<br>
   <label for=“courses”>List of courses </label>
   
     <select name="courses" id="courses">
@@ -109,13 +150,13 @@
         <option value="phys">Physics</option>
       </optgroup>
     </select>
-  </div>
-  
+  </div> 
 <br>
 
   <input name="submit" type="submit" value="Enroll">
   <input name="startover" type="reset">
    </section>
+   
    <section id="backUp">
     <a href="#top">Back to top</a>
    </section>
