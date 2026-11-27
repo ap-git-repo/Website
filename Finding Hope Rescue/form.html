@@ -27,25 +27,41 @@
    <br class="clear">
 </header>
 
-<main>
-  <form>
-   <div class="form-row">
+<main id="formBase">
+<h1>Please fill out the following information</h1>
+<br>
+  <form method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
+  autocomplete="on">
+  <section>
+  <h2>Personal Details</h2>
+   <div>
    <label class="right-label">Name: </label>  
     <input  autofocus="true" type="text" name=“username" 
     placeholder="Enter your name" size="30" maxlength="20" required>
    </div>
-  <div class="form-row">
+  <div>
+  <label class="right-label">Age: </label>
+    <input type="text" name="age" placeholder="Enter your age" 
+     size="30" maxlength="20">
+  </div>
+  <div>
+  <label class="right-label">Email: </label>
+    <input type="text" name="email" placeholder="Enter your email address" 
+     size="30" maxlength="20">
+  </div>
+  <div>
   <label class="right-label">Address 1: </label>
     <input type="text" name="useradd1" placeholder="Enter your address 1" 
     size="30" maxlength="20" required>
   </div>
-  <div class="form-row">
-  <label class="right-label">Address 2: </label>
+  <div>
+  <label class="right-label">Address 2 (optional): </label>
     <input type="text" name="useradd2" placeholder="Enter your address 2" 
      size="30" maxlength="20">
-  <div class="form-row">
+  </div>
+  <div>
   <label class="right-label" for=“area”>County:</label>
-    <select name="area" id="area">
+    <select name="area" id="area" required>
       <optgroup label="Munster">
         <option value="cork" selected="selected">Cork</option>
         <option value="kerr">Kerry</option>
@@ -88,73 +104,107 @@
       </optgroup>
     </select>
   </div> 
-  <div class="form-row">
+  <div>
   <label class="right-label">Eircode: </label>
     <input type="text" name="eircode" placeholder="Enter your eircode" 
      size="30" maxlength="8" required>
   </div>
-  <div class="form-row">
-  <label class="right-label">Age: </label>
-    <input type="text" name="age" placeholder="Enter your age" 
-     size="30" maxlength="20">
-  </div>
   
 <br>
+<hr>
+  </section>
+<br>  
 
-  <label>Qualifications:<label>
-  
-  <div class="form-row">
-    <input type="checkbox" name="qualif" id=“qualifcert“ value="cert" checked=“checked” >
-    <label for=“qualifcert”>Cert</label>
+  <section>
+  <h2>Card Payment</h2>
+  <h3>Payment amount for reservation: </h3>
+  <div>
+    <input type="radio" name="reserve" id=“five“ value="week" checked=“checked” >
+    <label for=“five”>&euro;5 for a week reserved</label>
   </div>
   
-  <div class="form-row">
-    <input type="checkbox" name="qualif" id=“qualifdiploma “ value="diploma" >
-    <label for=“qualifdiploma” >Diploma </label>
+  <div>
+    <input type="radio" name="reserve" id=“ten “ value="fortnite" >
+    <label for=“ten” >&euro;10 for a fortnite reserved</label>
   </div>
   
-  <div class="form-row">
-    <input type="checkbox" name="qualif" id=“qualifdegree” value="degree" >
-    <label for=“qualifdegree”>Degree </label>
+  <div>
+    <input type="radio" name="reserve" id=“twenty” value="3week" >
+    <label for=“twenty”>&euro;20 for 3 weeks reserved</label>
   </div>
   
-    <input type="checkbox" name="qualif" id=“qualifmasters” value="masters" >
-    <label for=“qualifmasters”>Masters </label>
-    
-  <br><br>
-  
-  <label>Getting a grant:</label>
-  
-  <div class="form-row">
-    <input type="radio" name="grant" id=“grantyes” value="yes" >
-    <label for=“grantyes”>Yes </label>
+  <div>
+    <input type="radio" name="reserve" id=“twentyfive” value="month" >
+    <label for=“twentyfive”>&euro;25 for a month reserved</label>
   </div>
   
-    <input type="radio" name="grant" id=“grantno” value="no" >
-    <label for=“grantno”>No </label>
-    </form>
-
-  <div class="form-row">
-<br>
-  <label for=“courses”>List of courses </label>
-  
-    <select name="courses" id="courses">
-      <optgroup label="Computing, Business, Mathematics etc">
-        <option value="busi" selected="selected">Business</option>
-        <option value="comp">Computing</option>
-        <option value="math">Mathematics</option>
-      </optgroup>
-        <optgroup label="Construction, Engineering, Law etc">
-        <option value="cons">Construction</option>
-        <option value="law">Law</option>
-        <option value="phys">Physics</option>
-      </optgroup>
+  <h3>Card Details:</h3>
+  <div>
+  <label class="right-label" for=“card”>Card Type</label>
+    <select name="card" id="card">
+        <option value="visa" selected="selected">Visa</option>
+        <option value="mast">Mastercard</option>
     </select>
-  </div> 
+  </div>
+  <div>
+   <label class="right-label">Name on Card: </label>  
+    <input type="text" name=“cardname" size="30" maxlength="20" required>
+   </div>
+  <div>
+  <label class="right-label">Card Number: </label>
+    <input type="text" name="cardnumb" size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label class="right-label">Expiry Date: </label>
+    <input type="text" name="expiry" size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label class="right-label">Security Code (on back of card): </label>
+    <input type="text" name="security" size="30" maxlength="20" required>
+  </div>
+<br><br>
+<hr>
+  </section>
 <br>
-
-  <input name="submit" type="submit" value="Enroll">
-  <input name="startover" type="reset">
+  
+  <section>
+  <h2>User Experience - Optional</h2>
+  <label>Have you adopted from us before?</label>
+  <div>
+    <input type="radio" name="previous" id=“prevyes” value="yes" >
+    <label for=“prevyes”>Yes </label>
+  </div>
+  
+    <input type="radio" name="previous" id=“prevno” value="no" >
+    <label for=“prevno”>No </label>
+<br><br>
+  <div>
+<label>Please select all that apply:</label>
+  <div>
+    <input type="checkbox" name="userfeed" id=“layout” value="important">
+    <label for=“layout”>The layout of this site felt easy to navigate</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id=“colours” value="important">
+    <label for=“colours”>The colour scheme of this site was appealling to me</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id=“pictures” value="important">
+    <label for=“pictures”>The pictures of the animals where useful</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id=“contact” value="important">
+    <label for=“contact”>It was easy to find contact information regarding this animal</label>
+  </div>
+    <label for=“comments”>Any additional commets/recommendations? </label>
+  <div>
+    <textarea name="userfeed" id=“comments” rows"10" cols="65"></textarea>
+  </div>
+    </form>
+<br>
+  </section>
+  <input name="submit" type="submit" value="Finish">
+  <input name="startover" type="reset" value="Restart">
    </section>
    
    <section id="backUp">
@@ -167,24 +217,24 @@
   <nav>
       <section>
         <h3>Contact Details</h3>
-        <p>Placeholder<br>
-        Placeholder<br>
-        Placeholder<br>
-        Placeholder</p>
+        <p>Amanda Palka<br>
+        Email: <a href="mailto:T00301971@mymtu.ie">T00301971@mymtu.ie</a><br>
+        Phone: +353 85 858 5212<br>
+        Online support: <a href="">Click here</a></p>
       </section>
 
       <section>
         <h3>Navigation Links</h3>
         <p><a href="sitemap.html">Sitemap</a><br>
-        Placeholder<br>
+        <a href="index.html">Homepage</a><br>
         Placeholder<br>
         Placeholder</p>
       </section>
 
       <section>
         <h3>Copyright, Terms & Conditions</h3>
-        <p>Placeholder<br>
-        Placeholder<br>
+        <p><a href="Policies/privacypolicy.html">Privacy Policy</a><br>
+        Copyright &copy; 2026<br>
         Placeholder<br>
         Placeholder</p>
       </section>
