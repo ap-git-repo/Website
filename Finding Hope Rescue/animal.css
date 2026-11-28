@@ -112,8 +112,9 @@
     .animals{float:left;
             border:solid 1px #000;
             margin:5px 1px 6px 5px;
-            text-align:center;}
-            
+            text-align:center;
+            border-radius:20px;}
+    
     .animals figcaption {font-family:var(--font-prim);
                         font-size:2rem;
                         margin:0.1rem;}
@@ -133,7 +134,8 @@
                       color:#444;}
             
     .animalsImage{width:clamp(19rem, 15vw + 1rem, 19em);
-                 height:clamp(19rem, 15vw + 1rem, 19em);}
+                 height:clamp(19rem, 15vw + 1rem, 19em);
+                 border-radius:20px 20px 0px 0px;}
     
     .right-label {display: inline-block;
                   width: 150px;
