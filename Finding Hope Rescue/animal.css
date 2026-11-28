@@ -22,7 +22,7 @@
            --foot-bord:solid 2px #000;
            --foot-size:0.75rem;
            --foot-pad:0rem 3rem;}
-           
+      
     #hero  {--hero-back: #6EA9FA;
             --text-colour: #fff;
             --pad-space:clamp(4.75rem, 15vw, 10rem) 2rem;}
@@ -67,6 +67,7 @@
           color:var(--text-colour);
           font-family:var(--font-prim);
           padding:var(--pad-space);
+          /* https://pixabay.com/photos/dog-happy-pet-animal-outdoor-8014047/ */
           background-image: url("Images/Backgrounds/Banner.webp");
           background-repeat: no-repeat;
           background-position: top left;
@@ -133,8 +134,8 @@
     .animals a:active {text-decoration:var(--link-deco);
                       color:#444;}
             
-    .animalsImage{width:clamp(19rem, 15vw + 1rem, 19em);
-                 height:clamp(19rem, 15vw + 1rem, 19em);
+    .animalsImage{width:19rem;
+                 height:19rem;
                  border-radius:20px 20px 0px 0px;}
     
     .right-label {display: inline-block;
@@ -142,7 +143,7 @@
                   text-align: right;
                   margin-right: 10px}
         
-    input[type="text"] {padding: 5px;
+    input[type="text"], select {padding: 5px;
                         border: 1px solid #ccc}
                         
     form div {margin-bottom: 10px}

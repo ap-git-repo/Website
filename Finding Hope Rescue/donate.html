@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Finding Hope Rescue</title>
+    <title>Finding Hope Rescue - Donations</title>
     <meta charset='utf-8'>
     <meta name="keywords" content="adopt, rescue, adoption, rescues, finding hope rescue, dogs, cats, dog, cat, animal, animals, pet, pets">
     <meta name="description" content="Adopt and browse rescues from the Finding Hope Rescue web site">
@@ -10,16 +10,71 @@
     <link rel="stylesheet" href="animal.css">
   </head>
     <style>
-  .brief    {background-color:#acacac;
-            width:45vw;
+  #back {background-color:#6EA9FA;
+          color:var(--text-colour);
+          font-family:var(--font-prim);
+          padding:var(--pad-space);
+          /* https://pixabay.com/photos/woman-cat-feline-pet-model-beauty-6687637/ */
+          background-image: url("Images/Backgrounds/United.webp");
+          background-repeat: no-repeat;
+          background-position: top left;
+          background-size:100vw 100%;}
+  
+  .donation {background-color: var(--head-back);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 25rem);
+            border-radius:1rem;
+            text-align:center;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw 15vw 2vw 2vw;}
+    
+ .aboutDonate{background-color: var(--head-back);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 20rem);
+            border-radius:1rem;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw;
+            overflow: auto;}
+            
+    table {border:1px solid #000;
+           background-color: #fff;
+           width:100%;
+           height:60%;
+           border-collapse: seperate;
+           border-spacing:1vw;
+           font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+
+ td, th, tr {border:1px solid #000;
+            text-align:center;
+            width:25%;
+            margin:auto;
+            font-family:Arial;
+            background-color: #fff}
+            
+ #donateImage {width:15rem;
+              float:right;}
+              
+#sendFund  {background-color:#FAB108;
+            width:clamp(13rem, 15vw + 1rem, 20rem);
+            height:clamp(1rem, 1vw + 1rem, 13rem);
             border-radius:1rem;
             text-align:center;
             font-variant:small-caps;
             padding:0.6rem 0.1rem;
-            float:left;}
+            color:#fff;
+            font-weight: bold;
+            margin:5% auto;
+            font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+
+.selected {background-color:#BBD7FE;}
   </style>
   <body>
-  <header id="setHeader" id="top">
+<header id="setHeader" id="top">
+<!-- Created in Photoshop using the following brushes: 
+https://myphotoshopbrushes.com/resources/3523/28-free-love-brushes
+https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
    <picture>
       <source srcset="Logo/Pet_Logo_Text.webp" type="image/webp">
       <source srcset="Logo/Pet_Logo_Text.png" type="image/png">
@@ -27,6 +82,7 @@
    </picture>
    <nav>
    <picture>
+   <!-- https://www.svgrepo.com/svg/498964/menu -->
       <source srcset="Images/Burger_Menu.png" type="image/png">
       <img src="Images/Burger_Menu.jpg" alt="More navigation options" id="menu">
    </picture>
@@ -38,52 +94,55 @@
 </header>
 
 <main>
-<section class="brief">
+<div id="back">
+<section class="donation">
 <h2>Select Amount to Donate</h2>
 <table>
  <thead>
   <tr>
-   <th>Give Once</th>
-   <th>Monthly</th>
+   <th class="selected" colspan="2">Just Once</th>
+   <th colspan="2">Monthly</th>
   </tr>
  </thead>
  <tbody>
   <tr>
-   <th>&euro;5</th>
-   <th>&euro;10</th>
-   <th>&euro;15</th>
-   <th>&euro;20</th>
+   <td>&euro;5</td>
+   <td>&euro;10</td>
+   <td>&euro;15</td>
+   <td>&euro;20</td>
   </tr>
   <tr>
-   <th>&euro;25</th>
-   <th>&euro;30</th>
-   <th>&euro;50</th>
-   <th>&euro;100</th>
+   <td>&euro;25</td>
+   <td>&euro;30</td>
+   <td>&euro;50</td>
+   <td>&euro;100</td>
   </tr>
- </tfoot>
- <thead>
+ </tbody>
+ <tbody>
   <tr>
-   <th><form method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
-  autocomplete="on">
-   <label class="right-label">Custom:</label>  
-    <input autofocus="true" type="text" name=“donate" 
-    placeholder="Custom Amount" size="30" maxlength="20">
-   </div></form></th>
+   <td colspan="4"><form method="post" action="https://www.findinghoperescue.ie/form/formsort.php" autocomplete="on">
+   <label for="donate">Custom:</label>  
+    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></form></td>
   </tr>
- </tfoot>
+ </tbody>
 </table>
+<div id="sendFund">
+<p>Donate</p>
+</div>
 </section>
-
-<section class ="brief">
+<br class="clear">
+<section class="aboutDonate">
 <h2>About Your Donation</h2>
 <picture>
-  <source srcset="" type="image/png">
-  <img src="" alt="More navigation options" id="menu">
+<!-- https://www.pexels.com/photo/close-up-shot-of-a-dog-12228456/ -->
+  <source srcset="Images/HelpedAnimals/dog.webp" type="image/webp">
+  <source srcset="Images/HelpedAnimals/dog.png" type="image/png">
+  <img src="Images/HelpedAnimals/dog.jpg" alt="Picture of a sad dog" id="donateImage">
 </picture>
 <p>When you donate, all profits are put into the maintenace and upkeep of the rescue and animals.
 About 10% goes to maintaining the website and physical locations, 25% goes to our staff,
 60% goes to the animals and 5% is kept for emergency situations. Your donations help keep us
-bringing hope to our animals.</p>
+bringing hope to animals in  need.</p>
 </section>
     <br class="clear">
    </section>
@@ -91,6 +150,7 @@ bringing hope to our animals.</p>
     <a href="#top">Back to top</a>
    </section>
    <br class="clear">
+</div>
 </main>
 
 <footer id="setFooter">
@@ -114,17 +174,17 @@ bringing hope to our animals.</p>
       <section>
         <h3>Copyright, Terms & Conditions</h3>
         <p><a href="Policies/privacypolicy.html">Privacy Policy</a><br>
-        Copyright &copy; 2026<br>
+        Copyright &copy; Nov 2026<br>
         Placeholder<br>
         Placeholder</p>
       </section>
 
       <section>
         <h3>Special Thanks</h3>
-        <p>Placeholder<br>
-        Placeholder<br>
-        Placeholder<br>
-        Placeholder</p>
+        <p><a href="https://nspca.ie">NSPCA</a><br>
+        <a href="https://www.paws.ie">Paws Animal Rescue</a><br>
+        <a href="https://petmatch.ie">Pet Match</a><br>
+        <a href="https://www.hart.ie">H.A.R.T.</a></p>
       </section>
   </nav>
      <br class="clear">
