@@ -50,15 +50,15 @@
            border-radius:15px;
            font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
 
-table input[type=radio] {display:none;
-                        cursor:pointer;}
+table input[type=radio] {display:none;}
 
 table input[type=radio]:checked + label{background-color:#dedede;
-                                        border: 2px solid #5555AA;
-                                        width:1rem;
-                                        height:60%;
-                                        border-radius:10px;
-                                        font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+                                border: 2px solid #5555AA;
+                                width:clamp(10rem, 5vw + 2rem, 6rem);
+                                height:60%;
+                                padding:0px 2vw;
+                                border-radius:10px;
+                                font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
 
  td, th, tr {border:1px solid #000;
             border-radius:10px;
@@ -120,7 +120,7 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
 <div id="back">
 <section class="donation">
 <h2>Select Amount to Donate</h2>
-<form method="post" action="https://www.findinghoperescue.ie/form/formsort.php" autocomplete="on">
+<form method="post" action="https://www.findinghoperescue.ie/form/donate.php" autocomplete="on">
 <table>
  <thead>
   <tr>
@@ -145,9 +145,9 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
  <tbody>
   <tr>
    <td colspan="4">
-   <input autofocus="true" type="radio" name="donate" id="donate">
-   <label for="donate">Custom:</label>  
-    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></td>
+   <input type="radio" name="donate" id="donate" checked>
+   <label for="donate">Custom:  
+    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></label></td>
   </tr>
  </tbody>
 </table>
@@ -172,6 +172,32 @@ bringing hope to animals in need.</p>
   <source srcset="Images/HelpedAnimals/dog.png" type="image/png">
   <img src="Images/HelpedAnimals/dog.jpg" alt="Picture of a sad dog" id="donateImage">
 </picture>
+<table>
+<caption>Money Spent Last Month</caption>
+ <thead>
+  <tr>
+   <th colspan="2">Spent on</th>
+   <th colspan="2">Amount</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr> 
+   <td colspan="2">Theo's Heart Surgery</td>
+   <td colspan="2">&euro;1,500</td>
+  </tr>
+  <tr>
+   <td>&euro;25</td>
+   <td>&euro;30</td>
+   <td>&euro;50</td>
+   <td>&euro;100</td>
+  </tr>
+ </tbody>
+ <tfoot>
+  <tr>
+   <td colspan="4">To view previous months, please <a href="Money/spendingprevious.html">click here</a></td>
+  </tr>
+ </tfoot>
+</table>
 </section>
     <br class="clear">
    </section>

@@ -40,33 +40,33 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <section>
   <h2>Personal Details</h2>
    <div>
-   <label class="right-label">Name: </label>  
-    <input  autofocus="true" type="text" name=“username" 
+   <label for="username" class="right-label">Name: </label>  
+    <input autofocus="true" type="text" name="details" id=“username" 
     placeholder="Enter your name" size="30" maxlength="20" required>
    </div>
   <div>
-  <label class="right-label">Age: </label>
-    <input type="text" name="age" placeholder="Enter your age" 
+  <label for="age" class="right-label">Age: </label>
+    <input type="text" name="details" id="age" placeholder="Enter your age" 
      size="30" maxlength="20" required>
   </div>
   <div>
-  <label class="right-label">Email: </label>
-    <input type="text" name="email" placeholder="Enter your email address" 
+  <label for="email" class="right-label">Email: </label>
+    <input type="text" name="details" id="email" placeholder="Enter your email address" 
      size="30" maxlength="20" required>
   </div>
   <div>
-  <label class="right-label">Address 1: </label>
-    <input type="text" name="useradd1" placeholder="Enter your address 1" 
+  <label for="useradd1" class="right-label">Address 1: </label>
+    <input type="text" name="details" id="useradd1" placeholder="Enter your address 1" 
     size="30" maxlength="20" required>
   </div>
   <div>
-  <label class="right-label">Address 2 (optional): </label>
-    <input type="text" name="useradd2" placeholder="Enter your address 2" 
+  <label for="useradd2" class="right-label">Address 2 (optional): </label>
+    <input type="text" name="details" id="useradd2" placeholder="Enter your address 2" 
      size="30" maxlength="20">
   </div>
   <div>
-  <label class="right-label" for=“area”>County:</label>
-    <select name="area" id="area" required>
+  <label for="area" class="right-label" for=“area”>County:</label>
+    <select id="area" name="details" required>
       <optgroup label="Munster">
         <option value="cork" selected="selected">Cork</option>
         <option value="kerr">Kerry</option>
@@ -110,8 +110,8 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
     </select>
   </div> 
   <div>
-  <label class="right-label">Eircode: </label>
-    <input type="text" name="eircode" placeholder="Enter your eircode" 
+  <label for="eircode" class="right-label">Eircode: </label>
+    <input type="text" name="details" id="eircode" placeholder="Enter your eircode" 
      size="30" maxlength="8" required>
   </div>
   
@@ -124,28 +124,28 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <h2>Card Payment</h2>
   <h3>Payment amount for reservation: </h3>
   <div>
-    <input type="radio" name="reserve" id=“five“ value="week" checked=“checked” >
-    <label for=“five”>&euro;5 for a week reserved</label>
+    <input type="radio" name="reserve" id="five" value="week" checked=“checked” >
+    <label for="five">&euro;5 for a week reserved</label>
   </div>
   
   <div>
-    <input type="radio" name="reserve" id=“ten “ value="fortnite" >
-    <label for=“ten” >&euro;10 for a fortnite reserved</label>
+    <input type="radio" name="reserve" id="ten" value="fortnite">
+    <label for="ten" >&euro;10 for a fortnite reserved</label>
   </div>
   
   <div>
-    <input type="radio" name="reserve" id=“twenty” value="3week" >
-    <label for=“twenty”>&euro;20 for 3 weeks reserved</label>
+    <input type="radio" name="reserve" id="twenty" value="3week">
+    <label for="twenty">&euro;20 for 3 weeks reserved</label>
   </div>
   
   <div>
-    <input type="radio" name="reserve" id=“twentyfive” value="month" >
-    <label for=“twentyfive”>&euro;25 for a month reserved</label>
+    <input type="radio" name="reserve" id="twentyfive" value="month">
+    <label for="twentyfive">&euro;25 for a month reserved</label>
   </div>
   
   <h3>Card Details:</h3>
   <div>
-  <label class="right-label" for=“card”>Card Type</label>
+  <label class="right-label" for="card">Card Type</label>
     <select name="card" id="card">
         <option value="visa" selected="selected">Visa</option>
         <option value="mast">Mastercard</option>
@@ -153,7 +153,7 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   </div>
   <div>
    <label class="right-label">Name on Card: </label>  
-    <input type="text" name=“cardname" size="30" maxlength="20" required>
+    <input type="text" name="cardname" size="30" maxlength="20" required>
    </div>
   <div>
   <label class="right-label">Card Number: </label>
@@ -176,34 +176,34 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <h2>User Experience - Optional</h2>
   <label>Have you adopted from us before?</label>
   <div>
-    <input type="radio" name="previous" id=“prevyes” value="yes" >
-    <label for=“prevyes”>Yes </label>
+    <input type="radio" name="previous" id="prevyes" value="yes" >
+    <label for="prevyes">Yes </label>
   </div>
   
-    <input type="radio" name="previous" id=“prevno” value="no" >
-    <label for=“prevno”>No </label>
+    <input type="radio" name="previous" id="prevno" value="no" >
+    <label for="prevno">No </label>
 <br><br>
   <div>
 <label>Please select all that apply:</label>
   <div>
-    <input type="checkbox" name="userfeed" id=“layout” value="important">
-    <label for=“layout”>The layout of this site felt easy to navigate</label>
+    <input type="checkbox" name="userfeed" id="layout" value="important">
+    <label for="layout">The layout of this site felt easy to navigate</label>
   </div>
   <div>
-    <input type="checkbox" name="userfeed" id=“colours” value="important">
-    <label for=“colours”>The colour scheme of this site was appealling to me</label>
+    <input type="checkbox" name="userfeed" id="colours" value="important">
+    <label for="colours">The colour scheme of this site was appealling to me</label>
   </div>
   <div>
-    <input type="checkbox" name="userfeed" id=“pictures” value="important">
-    <label for=“pictures”>The pictures of the animals where useful</label>
+    <input type="checkbox" name="userfeed" id="pictures" value="important">
+    <label for="pictures">The pictures of the animals where useful</label>
   </div>
   <div>
-    <input type="checkbox" name="userfeed" id=“contact” value="important">
-    <label for=“contact”>It was easy to find contact information regarding this animal</label>
+    <input type="checkbox" name="userfeed" id="contact" value="important">
+    <label for="contact">It was easy to find contact information regarding this animal</label>
   </div>
-    <label for=“comments”>Any additional commets/recommendations? </label>
+    <label for="comments">Any additional commets/recommendations? </label>
   <div>
-    <textarea name="userfeed" id=“comments” rows"10" cols="65"></textarea>
+    <textarea name="userfeed" id="comments" rows"10" cols="65"></textarea>
   </div>
 <br>
   </section>
