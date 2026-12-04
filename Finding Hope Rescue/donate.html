@@ -50,16 +50,6 @@
            border-radius:15px;
            font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
 
-table input[type=radio] {display:none;}
-
-table input[type=radio]:checked + label{background-color:#dedede;
-                                border: 2px solid #5555AA;
-                                width:clamp(10rem, 5vw + 2rem, 6rem);
-                                height:60%;
-                                padding:0px 2vw;
-                                border-radius:10px;
-                                font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
-
  td, th, tr {border:1px solid #000;
             border-radius:10px;
             text-align:center;
@@ -89,9 +79,22 @@ table input[type=radio]:checked + label{background-color:#dedede;
                 color:#fff;
                 font-weight: bold;
                 font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+          
+table.expenses{border-collapse:collapse;
+         border:2px solid #000;
+         width:90vw;
+         margin:auto;}
+         
+table.expenses caption{font-family:Arial;
+                 text-align:left;
+                 font-weight:bold;}
+                 
+table.expenses th {background-color:var(--head-back);
+                   border:2px solid #000}
+             
+table.expenses tbody tr > td:first-child {background-color:#cecece}
 
-.selected {background-color:#dedede;
-          border: 2px solid #5555AA}
+table.expenses tfoot tr > td {background-color:#ffee99}
   </style>
   <body>
 <header id="setHeader" id="top">
@@ -121,10 +124,10 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
 <section class="donation">
 <h2>Select Amount to Donate</h2>
 <form method="post" action="https://www.findinghoperescue.ie/form/donate.php" autocomplete="on">
-<table>
+<table class="donate">
  <thead>
   <tr>
-   <th colspan="2"><input type="radio" name="choice" id="once" value="once"><label for="once">Just Once</label></th>
+   <th colspan="2"><input type="radio" name="choice" id="once" value="once" checked><label for="once">Just Once</label></th>
    <th colspan="2"><input type="radio" name="choice" id="monthly" value="monthly"><label for="monthly">Monthly</label></th>
   </tr>
  </thead>
@@ -172,7 +175,7 @@ bringing hope to animals in need.</p>
   <source srcset="Images/HelpedAnimals/dog.png" type="image/png">
   <img src="Images/HelpedAnimals/dog.jpg" alt="Picture of a sad dog" id="donateImage">
 </picture>
-<table>
+<table class="expenses">
 <caption>Money Spent Last Month</caption>
  <thead>
   <tr>
@@ -186,10 +189,24 @@ bringing hope to animals in need.</p>
    <td colspan="2">&euro;1,500</td>
   </tr>
   <tr>
-   <td>&euro;25</td>
-   <td>&euro;30</td>
-   <td>&euro;50</td>
-   <td>&euro;100</td>
+   <td colspan="2">Electric Bill</td>
+   <td colspan="2">&euro;450</td>
+  </tr>
+  <tr>
+   <td colspan="2">Animal Food</td>
+   <td colspan="2">&euro;280</td>
+  </tr>
+  <tr>
+   <td colspan="2">Cookie's Leg Check-up</td>
+   <td colspan="2">&euro;50</td>
+  </tr>
+  <tr>
+   <td colspan="2">Luna's Deworming Medication</td>
+   <td colspan="2">&euro;20</td>
+  </tr>
+  <tr>
+   <td colspan="2">Total</td>
+   <td colspan="2">&euro;2300</td>
   </tr>
  </tbody>
  <tfoot>

@@ -32,40 +32,40 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
    <br class="clear">
 </header>
 
-<main id="formBase">
+<main>
+  <form id="formBase" method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
+  autocomplete="on">
 <h1>Please fill out the following information</h1>
 <br>
-  <form method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
-  autocomplete="on">
   <section>
   <h2>Personal Details</h2>
    <div>
-   <label for="username" class="right-label">Name: </label>  
-    <input autofocus="true" type="text" name="details" id=“username" 
+   <label for="username">Name: </label><br>
+    <input autofocus="true" type="text" name="details" id="username" 
     placeholder="Enter your name" size="30" maxlength="20" required>
    </div>
   <div>
-  <label for="age" class="right-label">Age: </label>
+  <label for="age">Age: </label><br>
     <input type="text" name="details" id="age" placeholder="Enter your age" 
      size="30" maxlength="20" required>
   </div>
   <div>
-  <label for="email" class="right-label">Email: </label>
+  <label for="email">Email: </label><br>
     <input type="text" name="details" id="email" placeholder="Enter your email address" 
      size="30" maxlength="20" required>
   </div>
   <div>
-  <label for="useradd1" class="right-label">Address 1: </label>
+  <label for="useradd1">Address 1: </label><br>
     <input type="text" name="details" id="useradd1" placeholder="Enter your address 1" 
     size="30" maxlength="20" required>
   </div>
   <div>
-  <label for="useradd2" class="right-label">Address 2 (optional): </label>
+  <label for="useradd2">Address 2 (optional): </label><br>
     <input type="text" name="details" id="useradd2" placeholder="Enter your address 2" 
      size="30" maxlength="20">
   </div>
   <div>
-  <label for="area" class="right-label" for=“area”>County:</label>
+  <label for="area">County:</label><br>
     <select id="area" name="details" required>
       <optgroup label="Munster">
         <option value="cork" selected="selected">Cork</option>
@@ -110,7 +110,7 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
     </select>
   </div> 
   <div>
-  <label for="eircode" class="right-label">Eircode: </label>
+  <label for="eircode">Eircode: </label><br>
     <input type="text" name="details" id="eircode" placeholder="Enter your eircode" 
      size="30" maxlength="8" required>
   </div>
@@ -124,7 +124,7 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <h2>Card Payment</h2>
   <h3>Payment amount for reservation: </h3>
   <div>
-    <input type="radio" name="reserve" id="five" value="week" checked=“checked” >
+    <input type="radio" name="reserve" id="five" value="week" checked="checked">
     <label for="five">&euro;5 for a week reserved</label>
   </div>
   
@@ -145,26 +145,26 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   
   <h3>Card Details:</h3>
   <div>
-  <label class="right-label" for="card">Card Type</label>
+  <label for="card">Card Type</label><br>
     <select name="card" id="card">
         <option value="visa" selected="selected">Visa</option>
         <option value="mast">Mastercard</option>
     </select>
   </div>
   <div>
-   <label class="right-label">Name on Card: </label>  
+   <label>Name on Card: </label><br>
     <input type="text" name="cardname" size="30" maxlength="20" required>
    </div>
   <div>
-  <label class="right-label">Card Number: </label>
+  <label>Card Number: </label><br>
     <input type="text" name="cardnumb" size="30" maxlength="20" required>
   </div>
   <div>
-  <label class="right-label">Expiry Date: </label>
+  <label>Expiry Date: </label><br>
     <input type="text" name="expiry" size="30" maxlength="20" required>
   </div>
   <div>
-  <label class="right-label">Security Code (on back of card): </label>
+  <label>Security Code (on back of card): </label><br>
     <input type="text" name="security" size="30" maxlength="20" required>
   </div>
 <br><br>
@@ -211,7 +211,6 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <input name="startover" type="reset" value="Restart">
 </form>
    </section>
-   
    <section id="backUp">
     <a href="#top">Back to top</a>
    </section>
