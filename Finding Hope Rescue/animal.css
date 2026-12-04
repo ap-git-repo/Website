@@ -71,14 +71,14 @@
           background-image: url("Images/Backgrounds/Banner.webp");
           background-repeat: no-repeat;
           background-position: top left;
-          background-size:130vw 130%;}
+          background-size:130vw clamp(100%, 130vw, 130%);}
           
     #alignHero{width:45vw;
-              height:auto}
+              height:auto;}
               
     #name {font-size:2.55rem;
-             font-weight:bold;
-             margin-bottom:0.5rem;}
+          font-weight:bold;
+          margin-bottom:0.5rem;}
              
     #sub {font-size:1.5rem;
          font-style:italic;
@@ -125,8 +125,6 @@
     
     .animals a:hover {text-decoration:var(--link-deco);
                      color:#000;}
-                     
-    
     
     .animals a:visited {text-decoration:var(--link-deco);
                        color:#090054;}

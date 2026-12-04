@@ -7,6 +7,7 @@
     <meta name="description" content="Adopt and browse rescues from the Finding Hope Rescue web site">
     <meta name="author" content="Finding Hope Rescue">
     <meta name="copyright" content="&copy;November 2026">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="animal.css">
   </head>
     <style>
@@ -36,39 +37,61 @@
             padding:0.6rem 0.6rem;
             float:left;
             margin:2vw;
-            overflow: auto;}
+            font-size:1.8rem;
+            overflow: auto;
+            font-family:var(--font-prim);}
             
     table {border:1px solid #000;
-           background-color: #fff;
+           background-color: #eee;
            width:100%;
            height:60%;
            border-collapse: seperate;
            border-spacing:1vw;
+           border-radius:15px;
            font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
 
+table input[type=radio] {display:none;
+                        cursor:pointer;}
+
+table input[type=radio]:checked + label{background-color:#dedede;
+                                        border: 2px solid #5555AA;
+                                        width:1rem;
+                                        height:60%;
+                                        border-radius:10px;
+                                        font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+
  td, th, tr {border:1px solid #000;
+            border-radius:10px;
             text-align:center;
             width:25%;
             margin:auto;
             font-family:Arial;
             background-color: #fff}
             
- #donateImage {width:15rem;
-              float:right;}
+ #donateImage {width:30rem;
+              height:auto;
+              border-radius:3rem;
+              padding:0.6rem 0.6rem;
+              float:left;
+              margin:2vw;}
               
 #sendFund  {background-color:#FAB108;
             width:clamp(13rem, 15vw + 1rem, 20rem);
             height:clamp(1rem, 1vw + 1rem, 13rem);
             border-radius:1rem;
             text-align:center;
-            font-variant:small-caps;
             padding:0.6rem 0.1rem;
-            color:#fff;
-            font-weight: bold;
-            margin:5% auto;
-            font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+            margin:5% auto;}
+            
+#sendFund input {border:none;
+                background-color: transparent;
+                font-variant:small-caps;
+                color:#fff;
+                font-weight: bold;
+                font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
 
-.selected {background-color:#BBD7FE;}
+.selected {background-color:#dedede;
+          border: 2px solid #5555AA}
   </style>
   <body>
 <header id="setHeader" id="top">
@@ -97,52 +120,58 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
 <div id="back">
 <section class="donation">
 <h2>Select Amount to Donate</h2>
+<form method="post" action="https://www.findinghoperescue.ie/form/formsort.php" autocomplete="on">
 <table>
  <thead>
   <tr>
-   <th class="selected" colspan="2">Just Once</th>
-   <th colspan="2">Monthly</th>
+   <th colspan="2"><input type="radio" name="choice" id="once" value="once"><label for="once">Just Once</label></th>
+   <th colspan="2"><input type="radio" name="choice" id="monthly" value="monthly"><label for="monthly">Monthly</label></th>
   </tr>
  </thead>
  <tbody>
-  <tr>
-   <td>&euro;5</td>
-   <td>&euro;10</td>
-   <td>&euro;15</td>
-   <td>&euro;20</td>
+  <tr> 
+   <td><input type="radio" name="donate" id="fiver" value="5"><label for="fiver">&euro;5</label></td>
+   <td><input type="radio" name="donate" id="tener" value="10"><label for="tener">&euro;10</label></td>
+   <td><input type="radio" name="donate" id="fifteen" value="15"><label for="fifteen">&euro;15</label></td>
+   <td><input type="radio" name="donate" id="twenty" value="20"><label for="twenty">&euro;20</label></td>
   </tr>
   <tr>
-   <td>&euro;25</td>
-   <td>&euro;30</td>
-   <td>&euro;50</td>
-   <td>&euro;100</td>
+   <td><input type="radio" name="donate" id="twentyfive" value="25"><label for="twentyfive">&euro;25</label></td>
+   <td><input type="radio" name="donate" id="thirty" value="30"><label for="thirty">&euro;30</label></td>
+   <td><input type="radio" name="donate" id="fifty" value="50"><label for="fifty">&euro;50</label></td>
+   <td><input type="radio" name="donate" id="hundred" value="100"><label for="hundred">&euro;100</label></td>
   </tr>
  </tbody>
  <tbody>
   <tr>
-   <td colspan="4"><form method="post" action="https://www.findinghoperescue.ie/form/formsort.php" autocomplete="on">
+   <td colspan="4">
+   <input autofocus="true" type="radio" name="donate" id="donate">
    <label for="donate">Custom:</label>  
-    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></form></td>
+    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></td>
   </tr>
  </tbody>
 </table>
 <div id="sendFund">
-<p>Donate</p>
+<input name="submit" type="submit" value="Donate">
 </div>
+</form>
 </section>
 <br class="clear">
-<section class="aboutDonate">
+</div>
+<section> 
+<div class="aboutDonate">
 <h2>About Your Donation</h2>
+<p>When you donate, all profits are put into the maintenace and upkeep of the rescue and animals.
+About 10% goes to maintaining the website and physical locations, 25% goes to our staff,
+60% goes to the animals and 5% is kept for emergency situations. Your donations help keep us
+bringing hope to animals in need.</p>
+</div>
 <picture>
 <!-- https://www.pexels.com/photo/close-up-shot-of-a-dog-12228456/ -->
   <source srcset="Images/HelpedAnimals/dog.webp" type="image/webp">
   <source srcset="Images/HelpedAnimals/dog.png" type="image/png">
   <img src="Images/HelpedAnimals/dog.jpg" alt="Picture of a sad dog" id="donateImage">
 </picture>
-<p>When you donate, all profits are put into the maintenace and upkeep of the rescue and animals.
-About 10% goes to maintaining the website and physical locations, 25% goes to our staff,
-60% goes to the animals and 5% is kept for emergency situations. Your donations help keep us
-bringing hope to animals in  need.</p>
 </section>
     <br class="clear">
    </section>
@@ -150,7 +179,6 @@ bringing hope to animals in  need.</p>
     <a href="#top">Back to top</a>
    </section>
    <br class="clear">
-</div>
 </main>
 
 <footer id="setFooter">
