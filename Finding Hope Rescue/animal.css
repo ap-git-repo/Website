@@ -22,28 +22,13 @@
            --foot-bord:solid 2px #000;
            --foot-size:0.75rem;
            --foot-pad:0rem 3rem;}
-      
-    #hero  {--hero-back: #6EA9FA;
-            --text-colour: #fff;
-            --pad-space:clamp(4.75rem, 15vw, 10rem) 2rem;}
-            
-    .button{--butt-back: #FAB108;
-            --link-colour: #fff;
-            --link-visit: #fff;
-            --link-hover: #fff;
-            --link-deco: none;
-            --link-active: #000}
-            
+           
     #backUp{--link-colour: #000;
             --link-visit: #000;
             --link-hover: #000;
             --link-deco: none;
-            --link-active: #fff}
-    
-    #setHeader{background-color: var(--head-back);
-              border-bottom:var(--head-bord);
-              padding:var(--head-pad);}
-      
+            --link-active: #fff}   
+
     #logo {width:var(--logo-w);
           height:var(--logo-h);
           float:var(--logo-f);
@@ -60,8 +45,51 @@
     #inSearch{padding:clamp(0.5rem, 0.6vh + 0.16rem, 1.3rem);
              width:30vw;
              font-size:1.2rem;}
+             
+    #backUp {background-color:var(--top-colour);
+            border:var(--top-bord);
+            float:var(--top-align);}
+            
+    #backUp a:link  {text-decoration:var(--link-deco);
+                    color:var(--link-colour);}
     
-    .clear {clear:both;}
+    #backUp a:hover {text-decoration:var(--link-deco);
+                    color:var(--link-hover);}
+    
+    #backUp a:visited {text-decoration:var(--link-deco);
+                       color:var(--link-visit);}
+                    
+    #backUp a:active {text-decoration:var(--link-deco);
+                      color:var(--link-active);}
+            
+    #setFooter {background-color:var(--foot-back);
+                color:var(--foot-text);
+                font-size:var(--foot-size);
+                border-top:var(--foot-bord);}
+    
+    footer section {float:left;
+                    width:13vw;
+                    margin:1rem 0.5vw;
+                    padding:var(--foot-pad)}
+    
+    .clear {clear:both;}   
+                
+    /* start of index.html */
+    
+    #hero  {--hero-back: #6EA9FA;
+            --text-colour: #fff;
+            --pad-space:clamp(4.75rem, 15vw, 10rem) 2rem;}
+            
+    .button{--butt-back: #FAB108;
+            --link-colour: #fff;
+            --link-visit: #fff;
+            --link-hover: #fff;
+            --link-deco: none;
+            --link-active: #000}
+    
+    #setHeader{background-color: var(--head-back);
+              border-bottom:var(--head-bord);
+              padding:var(--head-pad);}
     
     #hero {background-color:var(--hero-back);
           color:var(--text-colour);
@@ -135,6 +163,10 @@
     .animalsImage{width:19rem;
                  height:19rem;
                  border-radius:20px 20px 0px 0px;}
+                 
+    /* end of index.html */
+    
+    /* start of form.html */
         
     input[type="text"], select {padding: 5px;
                         border: 1px solid #ccc}
@@ -146,30 +178,149 @@
               border-radius:10px;
               padding: 15px;
               background-color: #E5E2DE;}
-            
-    #backUp {background-color:var(--top-colour);
-            border:var(--top-bord);
-            float:var(--top-align);}
-            
-    #backUp a:link  {text-decoration:var(--link-deco);
-                    color:var(--link-colour);}
+              
+    /* end of form.html */
     
-    #backUp a:hover {text-decoration:var(--link-deco);
-                    color:var(--link-hover);}
+    /* start of aboutus.html */
+              
+    ul {margin:20px}
+  
+#locations{background-color: var(--head-back);
+          width:95%;
+          border-radius:1rem;
+          text-align:left;
+          padding:0.6rem 0.6rem;
+          margin:auto;}
+  
+  #backAbout {background-color:#6EA9FA;
+            color:var(--text-colour);
+            font-family:var(--font-prim);
+            padding:var(--pad-space);
+            /* https://pixabay.com/photos/dog-cat-pets-domestic-stable-5883275/ */
+            background-image: url("Images/Backgrounds/Friends.webp");
+            background-repeat: no-repeat;
+            background-position: bottom left;
+            background-size:100vw 130%;}
+  
+ .about{background-color: var(--head-back);
+        width:clamp(25rem, 43vw + 1rem, 50rem);
+        height:clamp(19rem, 43vw + 1rem, 25rem);
+        border-radius:1rem;
+        text-align:left;
+        padding:0.6rem 0.6rem;
+        float:left;
+        margin:2vw 15vw 2vw 2vw;}
+        
+    /* end of aboutus.html */
     
-    #backUp a:visited {text-decoration:var(--link-deco);
-                       color:var(--link-visit);}
-                    
-    #backUp a:active {text-decoration:var(--link-deco);
-                      color:var(--link-active);}
+    /* start of Whispy.html */
             
-    #setFooter {background-color:var(--foot-back);
-                color:var(--foot-text);
-                font-size:var(--foot-size);
-                border-top:var(--foot-bord);}
+  #profileImage {width:clamp(19rem, 15vw + 1rem, 19em);
+                 height:clamp(19rem, 15vw + 1rem, 19em);
+                 float:left;
+                 border-radius:10px;
+                 margin-left:2rem;}
+                 
+  .brief    {background-color:#acacac;
+            width:13rem;
+            margin:20px;
+            border-radius:1rem;
+            text-align:center;
+            font-variant:small-caps;
+            padding:0.6rem 0.1rem;
+            float:left;}
+            
+    /* end of Whispy.html */
     
-    footer section {float:left;
-                    width:13vw;
-                    margin:1rem 0.5vw;
-                    padding:var(--foot-pad)}
+    /* start of donate.html */
+    
+    #back {background-color:#6EA9FA;
+          color:var(--text-colour);
+          font-family:var(--font-prim);
+          padding:var(--pad-space);
+          /* https://pixabay.com/photos/woman-cat-feline-pet-model-beauty-6687637/ */
+          background-image: url("Images/Backgrounds/United.webp");
+          background-repeat: no-repeat;
+          background-position: top left;
+          background-size:100vw 100%;}
+  
+  .donation {background-color: var(--head-back);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 25rem);
+            border-radius:1rem;
+            text-align:center;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw 15vw 2vw 2vw;}
+    
+ .aboutDonate{background-color: var(--head-back);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 20rem);
+            border-radius:1rem;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw;
+            font-size:1.8rem;
+            overflow: auto;
+            font-family:var(--font-prim);}
+            
+    table {border:1px solid #000;
+           background-color: #eee;
+           width:100%;
+           height:60%;
+           border-collapse: seperate;
+           border-spacing:1vw;
+           border-radius:15px;
+           font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+
+ td, th, tr {border:1px solid #000;
+            border-radius:10px;
+            text-align:center;
+            width:25%;
+            margin:auto;
+            font-family:Arial;
+            background-color: #fff}
+            
+ #donateImage {width:30rem;
+              height:auto;
+              border-radius:3rem;
+              padding:0.6rem 0.6rem;
+              float:left;
+              margin:2vw;}
+              
+#sendFund  {background-color:#FAB108;
+            width:clamp(13rem, 15vw + 1rem, 20rem);
+            height:clamp(1rem, 1vw + 1rem, 13rem);
+            border-radius:1rem;
+            text-align:center;
+            padding:0.6rem 0.1rem;
+            margin:5% auto;}
+            
+#sendFund input {border:none;
+                background-color: transparent;
+                font-variant:small-caps;
+                color:#fff;
+                font-weight: bold;
+                font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+          
+table.expenses{border-collapse:collapse;
+         border:2px solid #000;
+         width:90vw;
+         margin:auto;}
+         
+table.expenses caption{font-family:Arial;
+                 text-align:left;
+                 font-weight:bold;}
+                 
+table.expenses th {background-color:var(--head-back);
+                   border:2px solid #000}
+             
+table.expenses tbody tr > td:first-child {background-color:#cecece;
+                                          border-radius:none;}
+
+table.expenses tfoot tr > td {background-color:#ffee99;
+                              border:2px solid #000;}
+                              
+        /* end of donate.html */
+    
 /* CSS Document */
