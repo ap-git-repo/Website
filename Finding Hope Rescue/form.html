@@ -11,15 +11,17 @@
     <link rel="stylesheet" href="animal.css">
   </head>
   <body>
-<header id="setHeader" id="top">
+<header class="setHeader" id="top">
 <!-- Created in Photoshop using the following brushes: 
 https://myphotoshopbrushes.com/resources/3523/28-free-love-brushes
 https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
+   <a href="index.html">
    <picture>
       <source srcset="Logo/Pet_Logo_Text.webp" type="image/webp">
       <source srcset="Logo/Pet_Logo_Text.png" type="image/png">
       <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" id="logo">
    </picture>
+   </a>
    <nav>
    <picture>
    <!-- https://www.svgrepo.com/svg/498964/menu -->
@@ -34,16 +36,16 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
 </header>
 
 <main>
-  <form id="formBase" method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
+  <form class="formBase" method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
   autocomplete="on">
 <h1>Please fill out the following information</h1>
 <br>
-  <section>
+  <fieldset>
   <h2>Personal Details</h2>
    <div>
    <label for="username">Name: </label><br>
-    <input autofocus="true" type="text" name="details" id="username" 
-    placeholder="Enter your name" size="30" maxlength="20" required>
+    <input autofocus type="text" name="details" id="username" 
+    placeholder="Enter your full name" size="30" maxlength="20" required>
    </div>
   <div>
   <label for="age">Age: </label><br>
@@ -68,8 +70,9 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   <div>
   <label for="area">County:</label><br>
     <select id="area" name="details" required>
+    <option value="">Please select a county</option>
       <optgroup label="Munster">
-        <option value="cork" selected="selected">Cork</option>
+        <option value="cork">Cork</option>
         <option value="kerr">Kerry</option>
         <option value="clar">Clare</option>
         <option value="lime">Limerick</option>
@@ -118,10 +121,10 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   
 <br>
 <hr>
-  </section>
+  </fieldset>
 <br>  
 
-  <section>
+  <fieldset>
   <h2>Card Payment</h2>
   <h3>Payment amount for reservation: </h3>
   <div>
@@ -170,10 +173,10 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   </div>
 <br><br>
 <hr>
-  </section>
+  </fieldset>
 <br>
   
-  <section>
+  <fieldset>
   <h2>User Experience - Optional</h2>
   <label>Have you adopted from us before?</label>
   <div>
@@ -204,17 +207,17 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
   </div>
     <label for="comments">Any additional commets/recommendations? </label>
   <div>
-    <textarea name="userfeed" id="comments" rows"10" cols="65"></textarea>
+    <textarea name="userfeed" id="comments" rows="10" cols="65"></textarea>
+  </div>
   </div>
 <br>
-  </section>
+  </fieldset>
   <input name="submit" type="submit" value="Finish">
   <input name="startover" type="reset" value="Restart">
 </form>
-   </section>
-   <section id="backUp">
+   <div id="backUp">
     <a href="#top">Back to top</a>
-   </section>
+   </div>
    <br class="clear">
 </main>
 

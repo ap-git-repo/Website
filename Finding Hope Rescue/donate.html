@@ -11,15 +11,17 @@
     <link rel="stylesheet" href="animal.css">
   </head>
   <body>
-<header id="setHeader" id="top">
+<header class="setHeader" id="top">
 <!-- Created in Photoshop using the following brushes: 
 https://myphotoshopbrushes.com/resources/3523/28-free-love-brushes
 https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
+   <a href="index.html">
    <picture>
       <source srcset="Logo/Pet_Logo_Text.webp" type="image/webp">
       <source srcset="Logo/Pet_Logo_Text.png" type="image/png">
       <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" id="logo">
    </picture>
+   </a>
    <nav>
    <picture>
    <!-- https://www.svgrepo.com/svg/498964/menu -->
@@ -36,9 +38,9 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
 <main>
 <div id="back">
 <section class="donation">
-<h2>Select Amount to Donate</h2>
+<h1>Select Amount to Donate</h1>
 <form method="post" action="https://www.findinghoperescue.ie/form/donate.php" autocomplete="on">
-<table class="donate">
+<table class="donateTable">
  <thead>
   <tr>
    <th colspan="2"><input type="radio" name="choice" id="once" value="once" checked><label for="once">Just Once</label></th>
@@ -62,9 +64,8 @@ https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
  <tbody>
   <tr>
    <td colspan="4">
-   <input type="radio" name="donate" id="donate" checked>
-   <label for="donate">Custom:  
-    <input autofocus="true" type="text" name="donate" id="donate" placeholder="Custom Amount" size="30" maxlength="20"></label></td>
+    <label for="donate">Custom: <input type="radio" name="donate" id="donate" checked></label>
+    <input autofocus type="text" name="donate"  placeholder="Custom Amount" size="30" maxlength="20"></td>
   </tr>
  </tbody>
 </table>
@@ -93,48 +94,47 @@ bringing hope to animals in need.</p>
 <caption>Money Spent Last Month</caption>
  <thead>
   <tr>
-   <th colspan="2">Spent on</th>
-   <th colspan="2">Amount</th>
+   <th>Spent on</th>
+   <th >Amount</th>
   </tr>
  </thead>
  <tbody>
   <tr> 
-   <td colspan="2">Theo's Heart Surgery</td>
-   <td colspan="2">&euro;1,500</td>
+   <td>Theo's Heart Surgery</td>
+   <td>&euro;1,500</td>
   </tr>
   <tr>
-   <td colspan="2">Electric Bill</td>
-   <td colspan="2">&euro;450</td>
+   <td>Electric Bill</td>
+   <td>&euro;450</td>
   </tr>
   <tr>
-   <td colspan="2">Animal Food</td>
-   <td colspan="2">&euro;280</td>
+   <td>Animal Food</td>
+   <td>&euro;280</td>
   </tr>
   <tr>
-   <td colspan="2">Cookie's Leg Check-up</td>
-   <td colspan="2">&euro;50</td>
+   <td>Cookie's Leg Check-up</td>
+   <td>&euro;50</td>
   </tr>
   <tr>
-   <td colspan="2">Luna's Deworming Medication</td>
-   <td colspan="2">&euro;20</td>
+   <td>Luna's Deworming Medication</td>
+   <td>&euro;20</td>
   </tr>
   <tr>
-   <td colspan="2">Total Expenses</td>
-   <td colspan="2">&euro;2300</td>
+   <td>Total Expenses</td>
+   <td>&euro;2300</td>
   </tr>
  </tbody>
  <tfoot>
   <tr>
-   <td colspan="4">To view previous months, please <a href="Money/spendingprevious.html">click here</a></td>
+   <td colspan="2">To view previous months, please <a href="Money/spendingprevious.html">click here</a></td>
   </tr>
  </tfoot>
 </table>
 </section>
     <br class="clear">
-   </section>
-   <section id="backUp">
+   <div id="backUp">
     <a href="#top">Back to top</a>
-   </section>
+   </div>
    <br class="clear">
 </main>
 
