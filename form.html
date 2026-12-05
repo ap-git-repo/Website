@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Finding Hope Rescue Form</title>
+    <meta charset='utf-8'>
+    <meta name="keywords" content="adopt, rescue, adoption, rescues, finding hope rescue, dogs, cats, dog, cat, animal, animals, pet, pets">
+    <meta name="description" content="Adopt and browse rescues from the Finding Hope Rescue web site">
+    <meta name="author" content="Finding Hope Rescue">
+    <meta name="copyright" content="&copy;November 2026">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="animal.css">
+  </head>
+  <body>
+<header class="setHeader" id="top">
+<!-- Created in Photoshop using the following brushes: 
+https://myphotoshopbrushes.com/resources/3523/28-free-love-brushes
+https://myphotoshopbrushes.com/resources/4224/animals-doodles-brushes -->
+   <a href="index.html">
+   <picture>
+      <source srcset="Logo/Pet_Logo_Text.webp" type="image/webp">
+      <source srcset="Logo/Pet_Logo_Text.png" type="image/png">
+      <img src="Logo/Pet_Logo_Text.jpg" alt="Finding Hope Rescue logo" id="logo">
+   </picture>
+   </a>
+   <nav>
+   <picture>
+   <!-- https://www.svgrepo.com/svg/498964/menu -->
+      <source srcset="Images/Burger_Menu.png" type="image/png">
+      <img src="Images/Burger_Menu.jpg" alt="More navigation options" id="menu">
+   </picture>
+   <form id="search">
+      <input id="inSearch" type="search" name="query" placeholder="Search" size="40" maxlength="40">
+   </form>
+   </nav>
+   <br class="clear">
+</header>
+
+<main>
+  <form class="formBase" method="post" action="https://www.findinghoperescue.ie/form/formsort.php"
+  autocomplete="on">
+<h1>Please fill out the following information</h1>
+<br>
+  <fieldset>
+  <h2>Personal Details</h2>
+   <div>
+   <label for="username">Name: </label><br>
+    <input autofocus type="text" name="details" id="username" 
+    placeholder="Enter your full name" size="30" maxlength="20" required>
+   </div>
+  <div>
+  <label for="age">Age: </label><br>
+    <input type="text" name="details" id="age" placeholder="Enter your age" 
+     size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label for="email">Email: </label><br>
+    <input type="text" name="details" id="email" placeholder="Enter your email address" 
+     size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label for="useradd1">Address 1: </label><br>
+    <input type="text" name="details" id="useradd1" placeholder="Enter your address 1" 
+    size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label for="useradd2">Address 2 (optional): </label><br>
+    <input type="text" name="details" id="useradd2" placeholder="Enter your address 2" 
+     size="30" maxlength="20">
+  </div>
+  <div>
+  <label for="area">County:</label><br>
+    <select id="area" name="details" required>
+    <option value="">Please select a county</option>
+      <optgroup label="Munster">
+        <option value="cork">Cork</option>
+        <option value="kerr">Kerry</option>
+        <option value="clar">Clare</option>
+        <option value="lime">Limerick</option>
+        <option value="tipp">Tipperary</option>
+        <option value="wate">Waterford</option>
+      </optgroup>
+      <optgroup label="Ulster">
+        <option value="antr">Antrim</option>
+        <option value="arma">Armagh</option>
+        <option value="cava">Cavan</option>
+        <option value="derr">Derry/Londonderry</option>
+        <option value="done">Donegal</option>
+        <option value="down">Down</option>
+        <option value="ferm">Fermanagh</option>
+        <option value="mona">Monaghan</option>
+        <option value="tyro">Tyrone</option>
+      </optgroup>
+      <optgroup label="Leinster">
+        <option value="carl">Carlow</option>
+        <option value="dubl">Dublin</option>
+        <option value="kild">Kildare</option>
+        <option value="kilk">Kilkenny</option>
+        <option value="loai">Laois</option>
+        <option value="long">Longford</option>
+        <option value="lout">Louth</option>
+        <option value="meat">Meath</option>
+        <option value="offa">Offaly</option>
+        <option value="west">Westmeath</option>
+        <option value="wexf">Wexford</option>
+        <option value="wick">Wicklow</option>
+      </optgroup>
+      <optgroup label="Connacht">
+        <option value="galw">Galway</option>
+        <option value="leit">Leitrim</option>
+        <option value="mayo">Mayo</option>
+        <option value="rosc">Roscommon</option>
+        <option value="slig">Sligo</option>
+      </optgroup>
+    </select>
+  </div> 
+  <div>
+  <label for="eircode">Eircode: </label><br>
+    <input type="text" name="details" id="eircode" placeholder="Enter your eircode" 
+     size="30" maxlength="8" required>
+  </div>
+  
+<br>
+<hr>
+  </fieldset>
+<br>  
+
+  <fieldset>
+  <h2>Card Payment</h2>
+  <h3>Payment amount for reservation: </h3>
+  <div>
+    <input type="radio" name="reserve" id="five" value="week" checked="checked">
+    <label for="five">&euro;5 for a week reserved</label>
+  </div>
+  
+  <div>
+    <input type="radio" name="reserve" id="ten" value="fortnite">
+    <label for="ten" >&euro;10 for a fortnite reserved</label>
+  </div>
+  
+  <div>
+    <input type="radio" name="reserve" id="twenty" value="3week">
+    <label for="twenty">&euro;20 for 3 weeks reserved</label>
+  </div>
+  
+  <div>
+    <input type="radio" name="reserve" id="twentyfive" value="month">
+    <label for="twentyfive">&euro;25 for a month reserved</label>
+  </div>
+  
+  <h3>Card Details:</h3>
+  <div>
+  <label for="card">Card Type</label><br>
+    <select name="card" id="card">
+        <option value="visa" selected="selected">Visa</option>
+        <option value="mast">Mastercard</option>
+    </select>
+  </div>
+  <div>
+   <label>Name on Card: </label><br>
+    <input type="text" name="cardname" size="30" maxlength="20" required>
+   </div>
+  <div>
+  <label>Card Number: </label><br>
+    <input type="text" name="cardnumb" size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label>Expiry Date: </label><br>
+    <input type="text" name="expiry" size="30" maxlength="20" required>
+  </div>
+  <div>
+  <label>Security Code (on back of card): </label><br>
+    <input type="text" name="security" size="30" maxlength="20" required>
+  </div>
+<br><br>
+<hr>
+  </fieldset>
+<br>
+  
+  <fieldset>
+  <h2>User Experience - Optional</h2>
+  <label>Have you adopted from us before?</label>
+  <div>
+    <input type="radio" name="previous" id="prevyes" value="yes" >
+    <label for="prevyes">Yes </label>
+  </div>
+  
+    <input type="radio" name="previous" id="prevno" value="no" >
+    <label for="prevno">No </label>
+<br><br>
+  <div>
+<label>Please select all that apply:</label>
+  <div>
+    <input type="checkbox" name="userfeed" id="layout" value="important">
+    <label for="layout">The layout of this site felt easy to navigate</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id="colours" value="important">
+    <label for="colours">The colour scheme of this site was appealling to me</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id="pictures" value="important">
+    <label for="pictures">The pictures of the animals where useful</label>
+  </div>
+  <div>
+    <input type="checkbox" name="userfeed" id="contact" value="important">
+    <label for="contact">It was easy to find contact information regarding this animal</label>
+  </div>
+    <label for="comments">Any additional commets/recommendations? </label>
+  <div>
+    <textarea name="userfeed" id="comments" rows="10" cols="65"></textarea>
+  </div>
+  </div>
+<br>
+  </fieldset>
+  <input name="submit" type="submit" value="Finish">
+  <input name="startover" type="reset" value="Restart">
+</form>
+   <div id="backUp">
+    <a href="#top">Back to top</a>
+   </div>
+   <br class="clear">
+</main>
+
+<footer id="setFooter">
+  <nav>
+      <section>
+        <h3>Contact Details</h3>
+        <p>Amanda Palka<br>
+        Email: <a href="mailto:T00301971@mymtu.ie">T00301971@mymtu.ie</a><br>
+        Phone: +353 85 858 5212<br>
+        Online support: <a href="">Click here</a></p>
+      </section>
+
+      <section>
+        <h3>Navigation Links</h3>
+        <p><a href="sitemap.html">Sitemap</a><br>
+        <a href="index.html">Homepage</a><br>
+        <a href="donate.html">Donations</a><br>
+        <a href="aboutus.html">About Us</a></p>
+      </section>
+
+      <section>
+        <h3>Copyright, Terms & Conditions</h3>
+        <p><a href="Policies/privacypolicy.html">Privacy Policy</a><br>
+        <a href="Policies/terms&conditions.html">Terms and Contidtions</a><br>
+        Copyright &copy; Nov 2026<br>
+        Finding Hope Rescue&trade;</p>
+      </section>
+
+      <section>
+      <h3>Special Thanks</h3>
+        <p><a href="https://nspca.ie">NSPCA</a><br>
+        <a href="https://www.paws.ie">Paws Animal Rescue</a><br>
+        <a href="https://petmatch.ie">Pet Match</a><br>
+        <a href="https://www.hart.ie">H.A.R.T.</a></p>
+      </section>
+  </nav>
+     <br class="clear">
+</footer>
+  </body>
+</html>

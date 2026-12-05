@@ -1,0 +1,365 @@
+    *{margin:0px;
+      padding:0px;}
+    
+    :root {/* main colour palette */
+           --col-white:#FFF;
+           --col-light: #FFFCF7;
+           --col-grey: #E5E2DE;
+           --col-sky: #D2E8FC;
+           --col-darksky: #6EA9FA;
+           --col-bright: #FAB108;
+           --col-orange: #E68825;
+           --col-dark: #090054;
+           --col-black:#000;
+           --col-transp: none;
+           /* main colour palette */
+           
+           /* main borders */
+           --thin-bord:1px solid var(--col-black);
+           --thinW-bord:1px solid var(--col-white);
+           --def-bord:2px solid var(--col-black);
+           /* main borders */
+           
+            /* main padding */
+            --head-pad:clamp(0.3125rem, vw+0.16rem, 0.625rem);
+            --logo-w:clamp(4.9rem, 8vh + 1rem, 5.5rem);
+            --menu-w:clamp(4rem, 6vh + 1rem, 4.4rem);
+            /* main padding */
+            
+            /* main fonts */
+           --font-prim: Arial, Tahoma, Trebuchet MS, sans-serif;
+           --font-sec: Georgia, "Times New Roman", serif;
+           
+           --logo-h:auto;
+           --logo-f:left;
+           --logo-p:0px 20px;
+           
+           --menu-h:auto;
+           --menu-f:right;
+           --top-align:right;
+           --menu-p:10px 20px;
+           --foot-back:#D2E8FC;
+           --foot-text:#090054;
+           --foot-size:0.75rem;
+           --foot-pad:0rem 3rem;}
+           
+    h1, h2, h3, p {color: var(--col-dark)}
+            
+.setHeader{background-color: var(--col-sky);
+              border-bottom: var(--def-bord);
+              padding: var(--head-pad);}   
+
+    #logo {width:var(--logo-w);
+          height:var(--logo-h);
+          float:var(--logo-f);
+          padding:var(--logo-p);} 
+    
+    #menu {width:var(--menu-w);
+          height:var(--menu-h);
+          float:var(--menu-f);
+          padding:var(--menu-p);}
+    
+    #search {float:right;
+            padding:clamp(1rem, 1vh + 1rem, 1.5rem);}
+    
+    #inSearch{padding:clamp(0.5rem, 0.6vh + 0.16rem, 1.3rem);
+             width:30vw;
+             font-size:1.2rem;}
+             
+    #backUp {background-color:var(--col-bright);
+            border:var(--def-bord);
+            float:var(--top-align);}
+            
+    #backUp a:link  {text-decoration:var(--col-transp);
+                    color:var(--col-black);}
+    
+    #backUp a:hover {text-decoration:var(--col-transp);
+                    color:var(--col-black);}
+    
+    #backUp a:visited {text-decoration:var(--col-transp);
+                       color:var(--col-black);}
+                    
+    #backUp a:active {text-decoration:var(--col-transp);
+                      color:var(--col-white);}
+            
+    #setFooter {background-color:var(--col-sky);
+                color:var(--foot-text);
+                font-size:var(--foot-size);
+                border-top:var(--def-bord);}
+    
+    footer section {float:left;
+                    width:13vw;
+                    margin:1rem 0.5vw;
+                    padding:var(--foot-pad)}
+    
+    .clear {clear:both;}   
+                
+    /* start of index.html */
+    
+    .hero  {--pad-space:clamp(4.75rem, 15vw, 10rem) 2rem;}
+    
+    .hero {background-color:var(--col-darksky);
+          color:var(--col-white);
+          font-family:var(--font-prim);
+          padding:var(--pad-space);
+          /* https://pixabay.com/photos/dog-happy-pet-animal-outdoor-8014047/ - colour modified */
+          background-image: url("Images/Backgrounds/Banner.webp");
+          background-repeat: no-repeat;
+          background-position: top left;
+          background-size:130vw clamp(100%, 130vw, 130%);}
+          
+    .alignHero{width:45vw;
+              height:auto;}
+              
+    .name {font-size:2.55rem;
+          font-weight:bold;
+          color:var(--col-white);
+          margin-bottom:0.5rem;}
+             
+    .sub {font-size:1.5rem;
+         font-style:italic;
+         font-weight:bold;
+         color:var(--col-white);
+         margin-bottom:1rem;}
+         
+    .hero p {color:var(--col-white);}
+         
+    .donate{font-size:1.25rem;
+            margin-bottom:1rem;
+            font-weight:bold;}
+     
+    .button{background-color:var(--col-bright);
+            width:13rem;
+            border-radius:1rem;
+            text-align:center;
+            font-variant:small-caps;
+            padding:0.6rem 0.1rem;
+            font-weight:bold;}
+    
+    .button a:link  {text-decoration:var(--link-deco);
+                    color:var(--col-white);}
+    
+    .button a:hover {text-decoration:var(--link-deco);
+                    color:var(--col-white);}
+    
+    .button a:visited {text-decoration:var(--link-deco);
+                       color:var(--col-white);}
+                    
+    .button a:active {text-decoration:var(--link-deco);
+                      color:var(--col-black);}
+            
+    .heading {font-family:Georgia;
+             color:var(--col-dark);
+             margin: 25px 5px 10px 5px}
+        
+    .animals{float:left;
+            border:var(--thin-bord);
+            margin:5px 1px 6px 5px;
+            text-align:center;
+            border-radius:20px;}
+    
+    .animals figcaption {font-family:var(--font-prim);
+                        font-size:2rem;
+                        margin:0.1rem;}
+                        
+    .animals a:link  {text-decoration:var(--col-transp);
+                    color:var(--col-light);}
+    
+    .animals a:hover {text-decoration:var(--col-transp);
+                     color:var(--col-white);}
+    
+    .animals a:visited {text-decoration:var(--col-transp);
+                       color:var(--col-dark);}
+                    
+    .animals a:active {text-decoration:var(--col-transp);
+                      color:var(--col-light);}
+            
+    .animalsImage{width:19rem;
+                 height:19rem;
+                 border-radius:20px 20px 0px 0px;}
+                 
+    /* end of index.html */
+    
+    /* start of form.html */
+        
+    input[type="text"], select {padding: 5px;
+                        border: var(--thin-bord);}
+                        
+    form div {margin-bottom: 10px}
+    
+    .formBase {width: 95%;
+              margin: 3vh auto;
+              border-radius:10px;
+              padding: 15px;
+              background-color: var(--col-grey);}
+              
+    /* end of form.html */
+    
+    /* start of aboutus.html */
+              
+    ul {margin:20px}
+  
+.locations{background-color: var(--col-sky);
+          width:90%;
+          border-radius:1rem;
+          text-align:left;
+          padding:2rem;
+          margin:auto;}
+  
+  #backAbout {background-color:var(--col-darksky);
+            color:var(--text-colour);
+            font-family:var(--font-prim);
+            padding:var(--pad-space);
+            /* https://pixabay.com/photos/dog-cat-pets-domestic-stable-5883275/ */
+            background-image: url("Images/Backgrounds/Friends.webp");
+            background-repeat: no-repeat;
+            background-position: bottom left;
+            background-size:100vw 130%;}
+  
+ .about{background-color: var(--col-sky);
+        width:clamp(25rem, 43vw + 1rem, 50rem);
+        height:clamp(19rem, 43vw + 1rem, 25rem);
+        border-radius:1rem;
+        text-align:left;
+        padding:2rem;
+        float:left;
+        margin:2vw 15vw 2vw 2vw;}
+        
+    /* end of aboutus.html */
+    
+    /* start of Whispy.html */
+            
+  #profileImage {width:clamp(19rem, 15vw + 1rem, 19em);
+                 height:clamp(19rem, 15vw + 1rem, 19em);
+                 float:left;
+                 border-radius:10px;
+                 margin-left:2rem;}
+                 
+  .brief    {background-color:var(--col-grey);
+            width:13rem;
+            margin:20px;
+            border-radius:1rem;
+            text-align:center;
+            font-variant:small-caps;
+            padding:0.6rem 0.1rem;
+            float:left;}
+    
+    .reserve{background-color:var(--col-bright);
+            width:13rem;
+            border-radius:1rem;
+            text-align:center;
+            font-variant:small-caps;
+            padding:0.8rem 0.3rem;
+            font-weight:bold;
+            margin:2rem auto;
+            font-family:var(--font-prim);}
+            
+    .reserve a:link  {text-decoration:var(--col-transp);
+                    color:var(--col-white);}
+    
+    .reserve a:hover {text-decoration:var(--col-transp);
+                    color:var(--col-white);}
+    
+    .reserve a:visited {text-decoration:var(--col-transp);
+                       color:var(--col-white);}
+                    
+    .reserve a:active {text-decoration:var(--col-transp);
+                      color:var(--col-black);}
+                      
+    .descript {margin:2rem;}
+                      
+    /* end of Whispy.html */
+    
+    /* start of donate.html */
+    
+    #back {background-color:var(--col-darksky);
+          color:var(--text-colour);
+          font-family:var(--font-prim);
+          padding:var(--pad-space);
+          /* https://pixabay.com/photos/woman-cat-feline-pet-model-beauty-6687637/ */
+          background-image: url("Images/Backgrounds/United.webp");
+          background-repeat: no-repeat;
+          background-position: top left;
+          background-size:100vw 100%;}
+  
+  .donation {background-color: var(--col-sky);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 25rem);
+            border-radius:1rem;
+            text-align:center;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw 15vw 2vw 2vw;}
+    
+ .aboutDonate{background-color: var(--col-sky);
+            width:clamp(25rem, 43vw + 1rem, 50rem);
+            height:clamp(19rem, 43vw + 1rem, 20rem);
+            border-radius:1rem;
+            padding:0.6rem 0.6rem;
+            float:left;
+            margin:2vw;
+            font-size:1.8rem;
+            overflow: auto;
+            font-family:var(--font-prim);}
+            
+    .donateTable {border:var(--thin-bord);
+                 background-color: var(--col-grey);
+                 width:100%;
+                 height:60%;
+                 border-collapse: seperate;
+                 border-spacing:1vw;
+                 border-radius:15px;
+                 font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+
+ .donateTable td, th, tr {border:var(--thin-bord);
+                          border-radius:10px;
+                          text-align:center;
+                          width:25%;
+                          margin:auto;
+                          font-family:var(--font-prim);
+                          background-color: var(--col-white)}
+            
+ #donateImage {width:30rem;
+              height:auto;
+              border-radius:3rem;
+              padding:0.6rem 0.6rem;
+              float:right;
+              margin:2vw 5vw;}
+              
+#sendFund  {background-color:var(--col-bright);
+            width:clamp(13rem, 15vw + 1rem, 20rem);
+            height:clamp(1rem, 1vw + 1rem, 13rem);
+            border-radius:1rem;
+            text-align:center;
+            padding:0.6rem 0.1rem;
+            margin:5% auto;}
+            
+#sendFund input {border:none;
+                background-color: transparent;
+                font-variant:small-caps;
+                color:var(--col-white);
+                font-weight: bold;
+                font-size:clamp(0.16rem, 1vw + 1rem, 6rem);}
+          
+table.expenses{border-collapse:collapse;
+               border:var(--def-bord);
+               width:90vw;
+               margin:auto;}
+         
+table.expenses caption{font-family:Arial;
+                       text-align:left;
+                       font-weight:bold;}
+                 
+table.expenses th {background-color:var(--col-sky);
+                   border:var(--def-bord);}
+             
+table.expenses tbody tr > td:first-child {background-color:var(--col-grey);
+                                          border-radius:none;}
+
+table.expenses tfoot tr > td {background-color:var(--col-orange);
+                              border:var(--def-bord);
+                              font-weight:bold;}
+                              
+        /* end of donate.html */
+    
+/* CSS Document */
